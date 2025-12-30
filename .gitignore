@@ -1,0 +1,10 @@
+# Binarios y objetos
+bin/
+obj/
+*.o
+
+# Bases de datos temporales
+*.db
+
+# Archivos de depuración de VS Code
+.vscode/
